@@ -1,0 +1,24 @@
+{
+  "id": "/avivapp/",
+  "name": "AVIVAPP",
+  "short_name": "AVIVAPP",
+  "description": "Espacio privado de AVIVA MUSIC",
+  "lang": "es",
+  "start_url": "/avivapp/",
+  "scope": "/avivapp/",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "icons": [
+    {
+      "src": "/avivapp/aviva-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/avivapp/aviva-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
